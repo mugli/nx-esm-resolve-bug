@@ -1,0 +1,26 @@
+{
+  "name": "@example/nx-plugin",
+  "version": "0.0.0",
+  "type": "module",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "generators": "./generators.json",
+  "nx": {
+    "targets": {
+      "build": {
+        "command": "tsc -p tsconfig.json"
+      }
+    }
+  },
+  "dependencies": {
+    "@example/utils": "workspace:*",
+    "@nx/devkit": "23.1.1"
+  }
+}

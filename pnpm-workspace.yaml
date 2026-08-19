@@ -1,0 +1,3 @@
+packages:
+  - 'packages/*'
+allowBuilds: { '@swc/core': true, nx: true }

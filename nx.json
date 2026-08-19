@@ -1,0 +1,10 @@
+{
+  "plugins": [
+    {
+      "plugin": "@example/nx-plugin"
+    }
+  ],
+  "sync": {
+    "globalGenerators": ["@example/nx-plugin:sync"]
+  }
+}

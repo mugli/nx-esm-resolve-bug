@@ -1,0 +1,9 @@
+{
+  "generators": {
+    "sync": {
+      "factory": "./dist/generators/sync.js",
+      "schema": "./generators-schema.json",
+      "description": "A sync generator that loads @example/utils"
+    }
+  }
+}
